@@ -9,8 +9,8 @@ By participating, you agree to abide by our
 
 ## Getting Started
 
-You will need [Node.js](https://nodejs.org/) `>= 18`; Node 20 is recommended
-(see [.nvmrc](./.nvmrc)).
+You will need [Node.js](https://nodejs.org/) `^20.19.0 || ^22.13.0 || >=24`;
+Node 20 is recommended (see [.nvmrc](./.nvmrc)).
 
 1. [Fork](https://github.com/DoctorLai/rot47-converter/fork) and clone the repository:
    ```bash
