@@ -12,8 +12,8 @@ The ROT47 Cipher Tool is a single-page app continuously deployed from the
 
 ## Reporting a Vulnerability
 
-The tool runs entirely in your browser and does not collect or transmit any
-data. Even so, if you discover a security vulnerability, please report it
+The tool processes your text entirely in your browser and never transmits it.
+Even so, if you discover a security vulnerability, please report it
 responsibly:
 
 - **Preferred:** open a private report through
