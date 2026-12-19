@@ -5,7 +5,7 @@
 [![Deploy to GitHub Pages](https://github.com/DoctorLai/rot47-converter/actions/workflows/deploy.yaml/badge.svg)](https://github.com/DoctorLai/rot47-converter/actions/workflows/deploy.yaml)
 [![JavaScript](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/DoctorLai/rot47-converter/badges/.github/badges/javascript.json)](https://github.com/DoctorLai/rot47-converter/search?l=javascript)
 [![Top Language](https://img.shields.io/github/languages/top/DoctorLai/rot47-converter)](https://github.com/DoctorLai/rot47-converter)
-[![Node.js](https://img.shields.io/badge/node-%5E20.19%20%7C%7C%20%5E22.13%20%7C%7C%20%3E%3D24-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Node.js](https://img.shields.io/badge/node-%5E22.22.2%20%7C%7C%20%5E24.15.0%20%7C%7C%20%3E%3D26-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Code Style: Prettier](https://img.shields.io/badge/code_style-prettier-ff69b4?logo=prettier&logoColor=white)](https://prettier.io/)
 [![License: MIT](https://img.shields.io/github/license/DoctorLai/rot47-converter)](./LICENSE)
 [![Repo Size](https://img.shields.io/github/repo-size/DoctorLai/rot47-converter)](https://github.com/DoctorLai/rot47-converter)
@@ -44,7 +44,7 @@ Please note: this is the open source version of this online tool: [ROT47 Online 
 
 ## Installation
 
-To run the tool locally you'll need [Node.js](https://nodejs.org/) `^20.19.0 || ^22.13.0 || >=24`; Node 20 is recommended (see [.nvmrc](./.nvmrc)).
+To run the tool locally you'll need [Node.js](https://nodejs.org/) `^22.22.2 || ^24.15.0 || >=26`; Node 24 is recommended (see [.nvmrc](./.nvmrc)).
 
 1. Clone the repository:
 
