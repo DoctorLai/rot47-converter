@@ -5,7 +5,7 @@
 [![Deploy to GitHub Pages](https://github.com/DoctorLai/rot47-converter/actions/workflows/deploy.yaml/badge.svg)](https://github.com/DoctorLai/rot47-converter/actions/workflows/deploy.yaml)
 [![JavaScript](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/DoctorLai/rot47-converter/badges/.github/badges/javascript.json)](https://github.com/DoctorLai/rot47-converter/search?l=javascript)
 [![Top Language](https://img.shields.io/github/languages/top/DoctorLai/rot47-converter)](https://github.com/DoctorLai/rot47-converter)
-[![Node.js](https://img.shields.io/badge/node-%3E%3D18%20%7C%20recommended%2020-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Node.js](https://img.shields.io/badge/node-%5E20.19%20%7C%7C%20%5E22.13%20%7C%7C%20%3E%3D24-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Code Style: Prettier](https://img.shields.io/badge/code_style-prettier-ff69b4?logo=prettier&logoColor=white)](https://prettier.io/)
 [![License: MIT](https://img.shields.io/github/license/DoctorLai/rot47-converter)](./LICENSE)
 [![Repo Size](https://img.shields.io/github/repo-size/DoctorLai/rot47-converter)](https://github.com/DoctorLai/rot47-converter)
@@ -19,7 +19,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/DoctorLai/rot47-converter)
 
-A simple web-based tool to encode and decode text using the [ROT47 cipher](https://en.wikipedia.org/wiki/ROT47). This app is built with React + Vite and runs entirely in the browser. Type or paste your text, pick your language, and convert it with a click — nothing ever leaves your device.
+A simple web-based tool to encode and decode text using the [ROT47 cipher](https://en.wikipedia.org/wiki/ROT47). This app is built with React + Vite and runs entirely in the browser. Type or paste your text, pick your language, and convert it with a click — your text never leaves your device.
 
 > **Note:** ROT47 is a reversible obfuscation cipher, **not** secure encryption. Don't use it to protect sensitive data.
 
@@ -31,7 +31,7 @@ A simple web-based tool to encode and decode text using the [ROT47 cipher](https
 - **Copy to Clipboard**: One-click copy with visual feedback.
 - **Live Character Count**: See the length of your text as you type.
 - **Keyboard Friendly**: `Tab` inserts spaces; `Ctrl`/`Cmd` + `Enter` applies ROT47.
-- **Privacy First**: Runs 100% in the browser — no servers, no tracking. See [PRIVACY.md](./PRIVACY.md).
+- **Privacy First**: Your text is processed 100% in the browser and never sent to a server. See [PRIVACY.md](./PRIVACY.md).
 - **Deploy Easily**: `npm run deploy`, or push to `main` and let GitHub Actions publish it.
 
 ## Live Demo
@@ -44,7 +44,7 @@ Please note: this is the open source version of this online tool: [ROT47 Online 
 
 ## Installation
 
-To run the tool locally you'll need [Node.js](https://nodejs.org/) `>= 18`; Node 20 is recommended (see [.nvmrc](./.nvmrc)).
+To run the tool locally you'll need [Node.js](https://nodejs.org/) `^20.19.0 || ^22.13.0 || >=24`; Node 20 is recommended (see [.nvmrc](./.nvmrc)).
 
 1. Clone the repository:
 
@@ -128,6 +128,29 @@ The app is deployed to GitHub Pages. There are two options:
 - **Manual:** run `npm run deploy` to build and publish to the `gh-pages` branch.
 
 On the deployed site, the build date and commit hash are shown in the footer.
+
+## Analytics & Ads
+
+The deployed site uses Google Analytics and Google AdSense (see
+[PRIVACY.md](./PRIVACY.md)):
+
+- **Google Analytics** is loaded in [`index.html`](./index.html) from the shared
+  Google tag at `https://doctorlai.github.io/ga.js`. It only reports visits over
+  HTTPS, so local copies are not counted.
+- **Google AdSense** is added to production builds by a small plugin in
+  [`vite.config.js`](./vite.config.js); the dev server never loads it.
+
+Configure AdSense with these environment variables, set in your shell or in a
+`.env.local` file (`.env` is overwritten by `npm run deploy`):
+
+| Variable               | Default                   | Description                       |
+| ---------------------- | ------------------------- | --------------------------------- |
+| `VITE_ADSENSE_ENABLED` | `true`                    | Set to `false` to disable ads.    |
+| `VITE_ADSENSE_CLIENT`  | `ca-pub-5311181282559050` | Your AdSense publisher client ID. |
+
+For example, `VITE_ADSENSE_ENABLED=false npm run build`. To change the defaults
+used by the GitHub Actions deployment, edit `ADSENSE_DEFAULTS` in
+[`vite.config.js`](./vite.config.js).
 
 ## Contributing
 

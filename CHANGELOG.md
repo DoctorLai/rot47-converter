@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Google Analytics via the shared `https://doctorlai.github.io/ga.js` Google
+  tag.
+- Google AdSense on production builds, configurable with the
+  `VITE_ADSENSE_ENABLED` and `VITE_ADSENSE_CLIENT` environment variables.
+- The text in the text box is remembered across visits.
+
+### Changed
+
+- `localStorage` keys are now namespaced with a `rot47:` prefix.
+- The privacy policy now covers Google Analytics, AdSense, and the saved text.
+
+### Fixed
+
+- The documented Node.js requirement (`engines`, README, CONTRIBUTING) now
+  matches the toolchain: `^20.19.0 || ^22.13.0 || >=24` instead of `>= 18`.
+
 ## [1.1.0] - 2026-07-13
 
 ### Added
