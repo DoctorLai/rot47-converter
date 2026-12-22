@@ -34,6 +34,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   blocked.
 - Text keeps its punctuation in the right place when the interface is in Arabic,
   Persian, or Hebrew.
+- Browsers set to Chinese for Hong Kong or Macau, or to `zh-Hant`, now get
+  Traditional Chinese instead of Simplified Chinese.
 - Dark mode no longer has a white border around the page.
 - `Shift` + `Tab` now moves focus out of the text box instead of inserting
   spaces, which had trapped keyboard users.

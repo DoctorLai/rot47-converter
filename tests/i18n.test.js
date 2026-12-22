@@ -88,6 +88,13 @@ describe("i18n", () => {
     expect(detectLanguage(null, "zh")).toMatch(/^zh-/);
   });
 
+  it("picks Traditional Chinese for Hong Kong, Macau and zh-Hant", () => {
+    for (const tag of ["zh-HK", "zh-MO", "zh-Hant", "zh-Hant-HK"]) {
+      expect(detectLanguage(null, tag), tag).toBe("zh-TW");
+    }
+    expect(detectLanguage(null, "zh-Hans-HK")).toBe("zh-CN");
+  });
+
   it("falls back to the default language", () => {
     expect(detectLanguage(null, "xx-YY")).toBe(DEFAULT_LANGUAGE);
     expect(detectLanguage(undefined, undefined)).toBe(DEFAULT_LANGUAGE);

@@ -43,6 +43,8 @@ export function detectLanguage(saved, navigatorLanguage) {
   if (saved && translations[saved]) return saved;
   const nav = navigatorLanguage || "";
   if (translations[nav]) return nav;
+  // These also mean Traditional Chinese, but share only "zh" with "zh-TW".
+  if (/^zh-(Hant|HK|MO)\b/i.test(nav)) return "zh-TW";
   const short = nav.split("-")[0];
   if (short && translations[short]) return short;
   const regional = Object.keys(translations).find(
