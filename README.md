@@ -17,7 +17,6 @@
 [![Stars](https://img.shields.io/github/stars/DoctorLai/rot47-converter?style=flat)](https://github.com/DoctorLai/rot47-converter/stargazers)
 [![Watchers](https://img.shields.io/github/watchers/DoctorLai/rot47-converter?style=flat)](https://github.com/DoctorLai/rot47-converter/watchers)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/DoctorLai/rot47-converter)
 
 A simple web-based tool to encode and decode text using the [ROT47 cipher](https://en.wikipedia.org/wiki/ROT47). This app is built with React + Vite and runs entirely in the browser. Type or paste your text, pick your language, and convert it with a click — your text never leaves your device.
 
