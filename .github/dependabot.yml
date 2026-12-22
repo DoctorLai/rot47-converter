@@ -16,6 +16,12 @@ updates:
         dependency-type: "development"
         patterns:
           - "*"
+    ignore:
+      # npm ci fails with ESLint 10 until eslint-plugin-react supports it.
+      - dependency-name: "eslint"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@eslint/js"
+        update-types: ["version-update:semver-major"]
 
   # Keep GitHub Actions up to date.
   - package-ecosystem: "github-actions"
