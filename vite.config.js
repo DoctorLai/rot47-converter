@@ -43,7 +43,8 @@ function staticText() {
   return {
     name: "static-text",
     apply: "build",
-    transformIndexHtml() {
+    transformIndexHtml(html, { path }) {
+      if (path !== "/index.html") return;
       // English first, to match <html lang="en">.
       const files = readdirSync("src/lang").filter((f) => f !== "en.json");
       const sections = ["en.json", ...files].map((file) => {
@@ -89,6 +90,8 @@ export default defineConfig(({ mode }) => {
     ],
     build: {
       outDir: "dist",
+      // List new pages in public/sitemap.xml too.
+      rolldownOptions: { input: ["index.html", "docs/index.html"] },
     },
   };
 });

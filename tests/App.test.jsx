@@ -196,6 +196,14 @@ describe("App", () => {
     expect(document.documentElement.dir).toBe("ltr");
   });
 
+  it("links to the tutorial", () => {
+    render(<App />);
+    expect(screen.getByRole("link", { name: "Tutorial" })).toHaveAttribute(
+      "href",
+      "./docs/",
+    );
+  });
+
   it("links to the privacy policy", () => {
     render(<App />);
     expect(

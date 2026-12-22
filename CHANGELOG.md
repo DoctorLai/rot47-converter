@@ -18,6 +18,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - A canonical URL and `sitemap.xml`.
 - Every translated title and description in the built HTML source, for crawlers
   and visitors without JavaScript.
+- A [tutorial](https://doctorlai.github.io/rot47-converter/docs/), linked from
+  the app in all 25 languages.
 
 ### Changed
 

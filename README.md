@@ -37,6 +37,8 @@ A simple web-based tool to encode and decode text using the [ROT47 cipher](https
 
 The live demo is deployed to: [GitHub Page: ROT47 Cipher Tool](https://doctorlai.github.io/rot47-converter/)
 
+New to ROT47? Read the [tutorial](https://doctorlai.github.io/rot47-converter/docs/).
+
 ![image](https://github.com/user-attachments/assets/6d2593cd-4623-44f5-9f92-8bed2a508643)
 
 Please note: this is the open source version of this online tool: [ROT47 Online Cipher](https://rot47.net/)
@@ -126,10 +128,13 @@ The app is deployed to GitHub Pages. There are two options:
   GitHub Actions**.
 - **Manual:** run `npm run deploy` to build and publish to the `gh-pages` branch.
 
-On the deployed site, the build date and commit hash are shown in the footer.
+Both also publish the tutorial, [`docs/index.html`](./docs/index.html), at
+`/docs/`. On the deployed site, the build date and commit hash are shown in the
+app's footer.
 
 To deploy at another URL, update `base` in [`vite.config.js`](./vite.config.js),
-the canonical URL in [`index.html`](./index.html), and
+the canonical URLs in [`index.html`](./index.html) and
+[`docs/index.html`](./docs/index.html), and
 [`public/sitemap.xml`](./public/sitemap.xml).
 
 ## Analytics & Ads
@@ -137,9 +142,10 @@ the canonical URL in [`index.html`](./index.html), and
 The deployed site uses Google Analytics and Google AdSense (see
 [PRIVACY.md](./PRIVACY.md)):
 
-- **Google Analytics** is loaded in [`index.html`](./index.html) from the shared
-  Google tag at `https://doctorlai.github.io/ga.js`. It only reports visits over
-  HTTPS, so local copies are not counted.
+- **Google Analytics** is loaded in [`index.html`](./index.html) and
+  [`docs/index.html`](./docs/index.html) from the shared Google tag at
+  `https://doctorlai.github.io/ga.js`. It only reports visits over HTTPS, so
+  local copies are not counted.
 - **Google AdSense** is added to production builds by a small plugin in
   [`vite.config.js`](./vite.config.js); the dev server never loads it.
 
@@ -168,6 +174,7 @@ Contributions are welcome! Please read the
 
 ## Documentation & Community
 
+- 📖 [Tutorial](https://doctorlai.github.io/rot47-converter/docs/)
 - 📘 [AI-generated wiki (DeepWiki)](https://deepwiki.com/DoctorLai/rot47-converter)
 - 🛟 [Support](./SUPPORT.md)
 - 🔒 [Security Policy](./SECURITY.md)

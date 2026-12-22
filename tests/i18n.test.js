@@ -22,6 +22,7 @@ const REQUIRED_KEYS = [
   "languageLabel",
   "versionLabel",
   "doubleRotation",
+  "tutorial",
   "learnMore",
   "madeWith",
   "coffeePrompt",

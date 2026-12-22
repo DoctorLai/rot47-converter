@@ -153,6 +153,11 @@ export default function App() {
           {t("doubleRotation")} <code>rot47(rot47(x)) = x</code>
         </p>
         <p>
+          <a href="./docs/" target="_blank" rel="noopener">
+            {t("tutorial")}
+          </a>
+        </p>
+        <p>
           <a href="https://rot47.net" target="_blank" rel="noopener noreferrer">
             {t("learnMore")}
           </a>

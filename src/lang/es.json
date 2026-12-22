@@ -12,6 +12,7 @@
   "languageLabel": "🌐 Idioma",
   "versionLabel": "Versión",
   "doubleRotation": "Es decir:",
+  "tutorial": "Tutorial",
   "learnMore": "Más información sobre ROT47 →",
   "description": "ROT47 es un cifrado de sustitución simple que desplaza cada carácter ASCII imprimible 47 posiciones, codificando el texto mientras conserva la legibilidad de los caracteres. Como el alfabeto de 94 caracteres ASCII imprimibles se rota la mitad de su tamaño (47), una doble rotación siempre se cancela a sí misma. ROT47 es un método ligero de ofuscación de texto.",
   "madeWith": "Hecho con ❤️ por",
