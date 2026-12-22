@@ -17,7 +17,6 @@
 [![Stars](https://img.shields.io/github/stars/DoctorLai/rot47-converter?style=flat)](https://github.com/DoctorLai/rot47-converter/stargazers)
 [![Watchers](https://img.shields.io/github/watchers/DoctorLai/rot47-converter?style=flat)](https://github.com/DoctorLai/rot47-converter/watchers)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/DoctorLai/rot47-converter)
 
 A simple web-based tool to encode and decode text using the [ROT47 cipher](https://en.wikipedia.org/wiki/ROT47). This app is built with React + Vite and runs entirely in the browser. Type or paste your text, pick your language, and convert it with a click — your text never leaves your device.
 
@@ -30,7 +29,7 @@ A simple web-based tool to encode and decode text using the [ROT47 cipher](https
 - **Dark Mode**: Toggle between light and dark modes; your choice is remembered.
 - **Copy to Clipboard**: One-click copy with visual feedback.
 - **Live Character Count**: See the length of your text as you type.
-- **Keyboard Friendly**: `Tab` inserts spaces; `Ctrl`/`Cmd` + `Enter` applies ROT47.
+- **Keyboard Friendly**: `Tab` inserts spaces and `Shift` + `Tab` leaves the text box; `Ctrl`/`Cmd` + `Enter` applies ROT47.
 - **Privacy First**: Your text is processed 100% in the browser and never sent to a server. See [PRIVACY.md](./PRIVACY.md).
 - **Deploy Easily**: `npm run deploy`, or push to `main` and let GitHub Actions publish it.
 
@@ -128,6 +127,10 @@ The app is deployed to GitHub Pages. There are two options:
 - **Manual:** run `npm run deploy` to build and publish to the `gh-pages` branch.
 
 On the deployed site, the build date and commit hash are shown in the footer.
+
+To deploy at another URL, update `base` in [`vite.config.js`](./vite.config.js),
+the canonical URL in [`index.html`](./index.html), and
+[`public/sitemap.xml`](./public/sitemap.xml).
 
 ## Analytics & Ads
 

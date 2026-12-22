@@ -14,16 +14,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Google AdSense on production builds, configurable with the
   `VITE_ADSENSE_ENABLED` and `VITE_ADSENSE_CLIENT` environment variables.
 - The text in the text box is remembered across visits.
+- A **Privacy Policy** link in the footer, translated into all 25 languages.
+- A canonical URL and `sitemap.xml`.
+- Every translated title and description in the built HTML source, for crawlers
+  and visitors without JavaScript.
 
 ### Changed
 
 - `localStorage` keys are now namespaced with a `rot47:` prefix.
 - The privacy policy now covers Google Analytics, AdSense, and the saved text.
+- The page description and keywords now describe the tool instead of its
+  framework.
 
 ### Fixed
 
+- `Shift` + `Tab` now moves focus out of the text box instead of inserting
+  spaces, which had trapped keyboard users.
 - The documented Node.js requirement (`engines`, README, CONTRIBUTING) now
-  matches the toolchain: `^20.19.0 || ^22.13.0 || >=24` instead of `>= 18`.
+  matches the toolchain: `^22.22.2 || ^24.15.0 || >=26` instead of `>= 18`.
 
 ## [1.1.0] - 2026-07-13
 

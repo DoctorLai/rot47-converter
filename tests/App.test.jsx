@@ -81,6 +81,17 @@ describe("App", () => {
     expect(textarea).toHaveValue("a  b");
   });
 
+  it("leaves Shift+Tab to the browser so focus can exit the text box", () => {
+    render(<App />);
+    const textarea = screen.getByRole("textbox");
+    const notCancelled = fireEvent.keyDown(textarea, {
+      key: "Tab",
+      shiftKey: true,
+    });
+    expect(notCancelled).toBe(true);
+    expect(textarea).toHaveValue("w6==@[ (@C=5P");
+  });
+
   it("applies ROT47 on Ctrl+Enter", () => {
     render(<App />);
     const textarea = screen.getByRole("textbox");
@@ -183,6 +194,16 @@ describe("App", () => {
     expect(document.documentElement.dir).toBe("rtl");
     fireEvent.change(select, { target: { value: "en" } });
     expect(document.documentElement.dir).toBe("ltr");
+  });
+
+  it("links to the privacy policy", () => {
+    render(<App />);
+    expect(
+      screen.getByRole("link", { name: "Privacy Policy" }),
+    ).toHaveAttribute(
+      "href",
+      "https://github.com/DoctorLai/rot47-converter/blob/main/PRIVACY.md",
+    );
   });
 
   it("shows the version with a commit hash when configured", () => {

@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Last updated: 2026-12-19_
+_Last updated: 2026-12-22_
 
 The ROT47 Cipher Tool is designed to keep the text you enter private.
 
@@ -54,9 +54,8 @@ for details.
 
 ## External Links
 
-The app links to third-party sites (for example, GitHub, Buy Me a Coffee, and
-[justyy.com](https://justyy.com)). Those sites have their own privacy policies,
-which we do not control.
+The app links to third-party sites (for example, GitHub and Buy Me a Coffee).
+Those sites have their own privacy policies, which we do not control.
 
 ## Changes
 

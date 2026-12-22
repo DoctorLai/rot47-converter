@@ -1,3 +1,4 @@
+import { readdirSync, readFileSync } from "node:fs";
 import { defineConfig, loadEnv } from "vite";
 import react from "@vitejs/plugin-react";
 
@@ -32,6 +33,44 @@ function adsense({ enabled, client }) {
   };
 }
 
+const escapeHtml = (text) =>
+  text.replaceAll("&", "&amp;").replaceAll("<", "&lt;");
+
+// Adds every translated title and description to the HTML source, for crawlers
+// and visitors without JavaScript. Otherwise they are only in the JavaScript
+// bundle.
+function staticText() {
+  return {
+    name: "static-text",
+    apply: "build",
+    transformIndexHtml() {
+      // English first, to match <html lang="en">.
+      const files = readdirSync("src/lang").filter((f) => f !== "en.json");
+      const sections = ["en.json", ...files].map((file) => {
+        const { title, description } = JSON.parse(
+          readFileSync(`src/lang/${file}`, "utf8"),
+        );
+        const children = [{ tag: "h2", children: escapeHtml(title) }];
+        if (description) {
+          children.push({ tag: "p", children: escapeHtml(description) });
+        }
+        const lang = file.replace(".json", "");
+        return { tag: "section", attrs: { lang, dir: "auto" }, children };
+      });
+      return [
+        {
+          tag: "noscript",
+          children: [
+            { tag: "p", children: "Enable JavaScript to use this tool." },
+            ...sections,
+          ],
+          injectTo: "body",
+        },
+      ];
+    },
+  };
+}
+
 // https://vitejs.dev/config/
 // Test configuration lives in vitest.config.js.
 export default defineConfig(({ mode }) => {
@@ -46,6 +85,7 @@ export default defineConfig(({ mode }) => {
           : ADSENSE_DEFAULTS.enabled,
         client: env.VITE_ADSENSE_CLIENT || ADSENSE_DEFAULTS.client,
       }),
+      staticText(),
     ],
     build: {
       outDir: "dist",

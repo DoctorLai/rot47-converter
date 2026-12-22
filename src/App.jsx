@@ -82,7 +82,7 @@ export default function App() {
 
   // Insert two spaces on Tab; apply ROT47 on Ctrl/Cmd + Enter.
   const handleKeyDown = (e) => {
-    if (e.key === "Tab") {
+    if (e.key === "Tab" && !e.shiftKey) {
       e.preventDefault();
 
       const textarea = e.target;
@@ -200,6 +200,15 @@ export default function App() {
               rel="noopener noreferrer"
             >
               ROT47 Cipher
+            </a>
+          </p>
+          <p>
+            <a
+              href="https://github.com/DoctorLai/rot47-converter/blob/main/PRIVACY.md"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t("privacyPolicy")}
             </a>
           </p>
           {appVersion && (
