@@ -87,6 +87,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Dark/light mode toggle with persistence.
 - Tab-key support that inserts spaces in the text area.
 
-[Unreleased]: https://github.com/DoctorLai/rot47-converter/compare/v1.1.0...HEAD
-[1.1.0]: https://github.com/DoctorLai/rot47-converter/releases/tag/v1.1.0
-[1.0.0]: https://github.com/DoctorLai/rot47-converter/releases/tag/v1.0.0
+[Unreleased]: https://github.com/DoctorLai/rot47-converter/compare/124c718...HEAD
+[1.1.0]: https://github.com/DoctorLai/rot47-converter/compare/226e357...124c718
+[1.0.0]: https://github.com/DoctorLai/rot47-converter/tree/226e357
