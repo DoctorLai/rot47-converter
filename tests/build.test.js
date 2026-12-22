@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 import { translations } from "../src/i18n";
 
 describe("production build", () => {
-  it("has the title and description in every language in the HTML source", async () => {
+  it("has every translated title and description in the HTML source", async () => {
     const { output } = await build({
       logLevel: "silent",
       build: { write: false },

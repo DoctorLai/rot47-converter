@@ -36,9 +36,9 @@ function adsense({ enabled, client }) {
 const escapeHtml = (text) =>
   text.replaceAll("&", "&amp;").replaceAll("<", "&lt;");
 
-// Adds the title and description in every language to the HTML source, for
-// crawlers and visitors without JavaScript. Otherwise they are only in the
-// JavaScript bundle.
+// Adds every translated title and description to the HTML source, for crawlers
+// and visitors without JavaScript. Otherwise they are only in the JavaScript
+// bundle.
 function staticText() {
   return {
     name: "static-text",

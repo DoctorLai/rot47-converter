@@ -16,8 +16,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The text in the text box is remembered across visits.
 - A **Privacy Policy** link in the footer, translated into all 25 languages.
 - A canonical URL and `sitemap.xml`.
-- The title and description in every language in the built HTML source, for
-  crawlers and visitors without JavaScript.
+- Every translated title and description in the built HTML source, for crawlers
+  and visitors without JavaScript.
 
 ### Changed
 
