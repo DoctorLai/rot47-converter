@@ -72,6 +72,24 @@ describe("App", () => {
     expect(screen.getByRole("textbox")).toHaveValue("");
   });
 
+  it("keeps working when the text is too long to save", () => {
+    render(<App />);
+    const textarea = screen.getByRole("textbox");
+    // jsdom limits localStorage to 5 MB, like most browsers.
+    fireEvent.change(textarea, { target: { value: "A".repeat(5_000_001) } });
+    expect(textarea).toBeInTheDocument();
+  });
+
+  it("works when the browser blocks localStorage", () => {
+    const deny = () => {
+      throw new DOMException("Access is denied.", "SecurityError");
+    };
+    vi.spyOn(Storage.prototype, "getItem").mockImplementation(deny);
+    vi.spyOn(Storage.prototype, "setItem").mockImplementation(deny);
+    render(<App />);
+    expect(screen.getByRole("textbox")).toHaveValue("w6==@[ (@C=5P");
+  });
+
   it("inserts two spaces when Tab is pressed", () => {
     render(<App />);
     const textarea = screen.getByRole("textbox");

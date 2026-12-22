@@ -30,6 +30,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- The app no longer turns into a blank page when browser storage is full or
+  blocked.
 - `Shift` + `Tab` now moves focus out of the text box instead of inserting
   spaces, which had trapped keyboard users.
 - The documented Node.js requirement (`engines`, README, CONTRIBUTING) now

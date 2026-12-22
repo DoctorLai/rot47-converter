@@ -12,20 +12,38 @@ const STORAGE_KEYS = {
   text: "rot47:text",
 };
 
+// localStorage throws when it is full or when the browser blocks it. The app
+// works without it, so skip saving instead of crashing the page.
+function load(key) {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function save(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    // Not remembered for the next visit.
+  }
+}
+
 export default function App() {
   const [darkMode, setDarkMode] = useState(() => {
     // Load initial value from localStorage
-    const saved = localStorage.getItem(STORAGE_KEYS.darkMode);
+    const saved = load(STORAGE_KEYS.darkMode);
     return saved === "true"; // convert string to boolean
   });
 
   const [lang, setLang] = useState(() =>
-    detectLanguage(localStorage.getItem(STORAGE_KEYS.lang), navigator.language),
+    detectLanguage(load(STORAGE_KEYS.lang), navigator.language),
   );
 
   const [text, setText] = useState(() => {
     // Restore the previously entered text, falling back to the demo text.
-    const saved = localStorage.getItem(STORAGE_KEYS.text);
+    const saved = load(STORAGE_KEYS.text);
     return saved !== null ? saved : "w6==@[ (@C=5P";
   });
   const [copied, setCopied] = useState(false);
@@ -35,15 +53,15 @@ export default function App() {
   const t = (key) => translate(lang, key);
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEYS.darkMode, darkMode);
+    save(STORAGE_KEYS.darkMode, darkMode);
   }, [darkMode]);
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEYS.text, text);
+    save(STORAGE_KEYS.text, text);
   }, [text]);
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEYS.lang, lang);
+    save(STORAGE_KEYS.lang, lang);
     document.documentElement.lang = lang;
     document.documentElement.dir = isRTL(lang) ? "rtl" : "ltr";
   }, [lang]);
