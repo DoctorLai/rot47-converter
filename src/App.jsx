@@ -202,6 +202,15 @@ export default function App() {
               ROT47 Cipher
             </a>
           </p>
+          <p>
+            <a
+              href="https://github.com/DoctorLai/rot47-converter/blob/main/PRIVACY.md"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t("privacyPolicy")}
+            </a>
+          </p>
           {appVersion && (
             <p className="version">
               {t("versionLabel")}: {appVersion}

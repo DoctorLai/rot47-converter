@@ -129,6 +129,10 @@ The app is deployed to GitHub Pages. There are two options:
 
 On the deployed site, the build date and commit hash are shown in the footer.
 
+To deploy at another URL, update `base` in [`vite.config.js`](./vite.config.js),
+the canonical URL in [`index.html`](./index.html), and
+[`public/sitemap.xml`](./public/sitemap.xml).
+
 ## Analytics & Ads
 
 The deployed site uses Google Analytics and Google AdSense (see

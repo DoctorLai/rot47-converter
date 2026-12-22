@@ -14,11 +14,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Google AdSense on production builds, configurable with the
   `VITE_ADSENSE_ENABLED` and `VITE_ADSENSE_CLIENT` environment variables.
 - The text in the text box is remembered across visits.
+- A **Privacy Policy** link in the footer, translated into all 25 languages.
+- A canonical URL and `sitemap.xml`.
+- The title and description in every language in the built HTML source, for
+  crawlers and visitors without JavaScript.
 
 ### Changed
 
 - `localStorage` keys are now namespaced with a `rot47:` prefix.
 - The privacy policy now covers Google Analytics, AdSense, and the saved text.
+- The page description and keywords now describe the tool instead of its
+  framework.
 
 ### Fixed
 

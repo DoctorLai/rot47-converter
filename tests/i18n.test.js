@@ -27,6 +27,7 @@ const REQUIRED_KEYS = [
   "coffeePrompt",
   "coffee",
   "openSource",
+  "privacyPolicy",
   "alternatively",
 ];
 

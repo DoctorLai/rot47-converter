@@ -185,6 +185,16 @@ describe("App", () => {
     expect(document.documentElement.dir).toBe("ltr");
   });
 
+  it("links to the privacy policy", () => {
+    render(<App />);
+    expect(
+      screen.getByRole("link", { name: "Privacy Policy" }),
+    ).toHaveAttribute(
+      "href",
+      "https://github.com/DoctorLai/rot47-converter/blob/main/PRIVACY.md",
+    );
+  });
+
   it("shows the version with a commit hash when configured", () => {
     vi.stubEnv("VITE_APP_VERSION", "2026-07-13");
     vi.stubEnv("VITE_COMMIT_HASH", "abc1234");
