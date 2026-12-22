@@ -32,6 +32,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - The app no longer turns into a blank page when browser storage is full or
   blocked.
+- Text keeps its punctuation in the right place when the interface is in Arabic,
+  Persian, or Hebrew.
+- Dark mode no longer has a white border around the page.
 - `Shift` + `Tab` now moves focus out of the text box instead of inserting
   spaces, which had trapped keyboard users.
 - The documented Node.js requirement (`engines`, README, CONTRIBUTING) now
