@@ -28,6 +28,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- `Shift` + `Tab` now moves focus out of the text box instead of inserting
+  spaces, which had trapped keyboard users.
 - The documented Node.js requirement (`engines`, README, CONTRIBUTING) now
   matches the toolchain: `^20.19.0 || ^22.13.0 || >=24` instead of `>= 18`.
 

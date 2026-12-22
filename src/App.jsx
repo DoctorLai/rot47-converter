@@ -82,7 +82,7 @@ export default function App() {
 
   // Insert two spaces on Tab; apply ROT47 on Ctrl/Cmd + Enter.
   const handleKeyDown = (e) => {
-    if (e.key === "Tab") {
+    if (e.key === "Tab" && !e.shiftKey) {
       e.preventDefault();
 
       const textarea = e.target;

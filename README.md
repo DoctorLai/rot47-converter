@@ -30,7 +30,7 @@ A simple web-based tool to encode and decode text using the [ROT47 cipher](https
 - **Dark Mode**: Toggle between light and dark modes; your choice is remembered.
 - **Copy to Clipboard**: One-click copy with visual feedback.
 - **Live Character Count**: See the length of your text as you type.
-- **Keyboard Friendly**: `Tab` inserts spaces; `Ctrl`/`Cmd` + `Enter` applies ROT47.
+- **Keyboard Friendly**: `Tab` inserts spaces and `Shift` + `Tab` leaves the text box; `Ctrl`/`Cmd` + `Enter` applies ROT47.
 - **Privacy First**: Your text is processed 100% in the browser and never sent to a server. See [PRIVACY.md](./PRIVACY.md).
 - **Deploy Easily**: `npm run deploy`, or push to `main` and let GitHub Actions publish it.
 

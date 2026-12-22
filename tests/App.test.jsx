@@ -81,6 +81,17 @@ describe("App", () => {
     expect(textarea).toHaveValue("a  b");
   });
 
+  it("leaves Shift+Tab to the browser so focus can exit the text box", () => {
+    render(<App />);
+    const textarea = screen.getByRole("textbox");
+    const notCancelled = fireEvent.keyDown(textarea, {
+      key: "Tab",
+      shiftKey: true,
+    });
+    expect(notCancelled).toBe(true);
+    expect(textarea).toHaveValue("w6==@[ (@C=5P");
+  });
+
   it("applies ROT47 on Ctrl+Enter", () => {
     render(<App />);
     const textarea = screen.getByRole("textbox");
