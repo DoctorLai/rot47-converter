@@ -12,6 +12,7 @@
   "languageLabel": "🌐 語言",
   "versionLabel": "版本",
   "doubleRotation": "也就是說：",
+  "tutorial": "使用教學",
   "learnMore": "深入瞭解 ROT47 →",
   "description": "ROT47 是一種簡單的替換密碼，它將每個可列印的 ASCII 字元位移 47 位，在打亂文字的同時保持字元的可讀性。由於由 94 個可列印 ASCII 字元組成的字母表被旋轉了其大小的一半（47），因此兩次旋轉總會互相抵消。ROT47 是一種輕量級的文字混淆方法。",
   "madeWith": "由 ❤️ 製作，作者",

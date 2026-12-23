@@ -22,6 +22,7 @@ const REQUIRED_KEYS = [
   "languageLabel",
   "versionLabel",
   "doubleRotation",
+  "tutorial",
   "learnMore",
   "madeWith",
   "coffeePrompt",
@@ -85,6 +86,13 @@ describe("i18n", () => {
 
   it("matches a regional variant from a short code", () => {
     expect(detectLanguage(null, "zh")).toMatch(/^zh-/);
+  });
+
+  it("picks Traditional Chinese for Hong Kong, Macau and zh-Hant", () => {
+    for (const tag of ["zh-HK", "zh-MO", "zh-Hant", "zh-Hant-HK"]) {
+      expect(detectLanguage(null, tag), tag).toBe("zh-TW");
+    }
+    expect(detectLanguage(null, "zh-Hans-HK")).toBe("zh-CN");
   });
 
   it("falls back to the default language", () => {

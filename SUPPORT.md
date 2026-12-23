@@ -4,6 +4,8 @@ Thanks for using the ROT47 Cipher Tool! Here is how to get help.
 
 ## Documentation
 
+- [Tutorial](https://doctorlai.github.io/rot47-converter/docs/) — how to use the
+  tool and how ROT47 works.
 - [README](./README.md) — features, installation, and usage.
 - [AI-generated wiki (DeepWiki)](https://deepwiki.com/DoctorLai/rot47-converter)
   — a browsable overview of the codebase.

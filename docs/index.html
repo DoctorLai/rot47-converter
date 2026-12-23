@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ROT47 Tutorial: How to Encode and Decode Text</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Learn how to encode and decode text with ROT47, how the cipher works, how it differs from ROT13, and how to use it in JavaScript or a terminal."
+    />
+    <meta
+      name="keywords"
+      content="ROT47 tutorial, how to decode ROT47, how ROT47 works, ROT47 table, ROT47 vs ROT13, ROT47 JavaScript"
+    />
+    <link
+      rel="canonical"
+      href="https://doctorlai.github.io/rot47-converter/docs/"
+    />
+    <script async src="https://doctorlai.github.io/ga.js"></script>
+    <link rel="stylesheet" href="/src/App.css" />
+    <style>
+      main,
+      footer {
+        max-width: 45rem;
+        margin-inline: auto;
+      }
+
+      pre {
+        overflow-x: auto;
+        padding: 0.75rem;
+        border: 1px solid #888;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body class="app">
+    <script>
+      // Match the theme chosen in the app.
+      if (localStorage.getItem("rot47:darkMode") === "true") {
+        document.body.classList.add("dark");
+      }
+    </script>
+    <main class="description">
+      <h1>ROT47 tutorial</h1>
+      <p>
+        ROT47 scrambles text by swapping every letter, digit, and symbol for
+        another one. This page shows how to use it, how it works, and when not
+        to use it. <a href="../">Open the ROT47 tool</a>
+      </p>
+
+      <h2>Encode or decode text</h2>
+      <ol>
+        <li>
+          Open the <a href="../">ROT47 tool</a> and type or paste your text.
+        </li>
+        <li>
+          Select <strong>Apply ROT47</strong>, or press <kbd>Ctrl</kbd> +
+          <kbd>Enter</kbd> (<kbd>Cmd</kbd> + <kbd>Enter</kbd> on a Mac). The
+          result replaces your text.
+        </li>
+        <li>Select <strong>Copy</strong> to copy the result.</li>
+      </ol>
+      <p>
+        Encoding and decoding are the same step:
+        <code>Hello, World!</code> becomes <code>w6==@[ (@C=5P</code>, and
+        applying ROT47 to that gives you <code>Hello, World!</code> again.
+      </p>
+
+      <h2>How it works</h2>
+      <p>
+        ASCII has 94 visible characters, from <code>!</code> (code 33) to
+        <code>~</code> (code 126). ROT47 moves each one 47 places forward and
+        wraps around at the end. Because 47 is half of 94, the characters swap
+        in pairs. In this table, each character becomes the one directly above
+        or below it:
+      </p>
+      <pre>
+!"#$%&amp;'()*+,-./0123456789:;&lt;=&gt;?@ABCDEFGHIJKLMNO
+PQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~</pre>
+      <p>
+        Everything else stays the same, including spaces, line breaks, accented
+        letters, emoji, and other alphabets.
+      </p>
+
+      <h2>ROT47 in code</h2>
+      <p>In JavaScript:</p>
+      <pre><code>const rot47 = (text) =&gt;
+  text.replace(/[!-~]/g, (c) =&gt;
+    String.fromCharCode(((c.charCodeAt(0) - 33 + 47) % 94) + 33),
+  );</code></pre>
+      <p>In a Linux or macOS terminal:</p>
+      <pre><code>echo 'Hello, World!' | tr '!-~' 'P-~!-O'</code></pre>
+
+      <h2>ROT47 or ROT13?</h2>
+      <p>
+        ROT13 changes only the letters A to Z, so numbers and punctuation stay
+        readable. ROT47 changes those too, which hides more of the text.
+      </p>
+
+      <h2>Is ROT47 secure?</h2>
+      <p>
+        No. There is no key, so anyone can decode it. Use it to hide spoilers or
+        puzzle answers, never passwords or private data.
+      </p>
+
+      <h2>Your text stays on your device</h2>
+      <p>
+        The tool runs in your browser and never sends your text to a server. It
+        remembers your text, language, and theme in this browser for your next
+        visit. Select <strong>Clear</strong> to remove the text.
+      </p>
+
+      <h2>Get help</h2>
+      <p>
+        <a href="https://github.com/DoctorLai/rot47-converter/issues"
+          >Report a problem</a
+        >
+        on GitHub. To run or change the tool yourself, read the
+        <a href="https://github.com/DoctorLai/rot47-converter#readme">README</a
+        >.
+      </p>
+    </main>
+    <footer>
+      <p>
+        This page uses Google Analytics and may show Google AdSense ads. Both
+        use cookies.
+        <a
+          href="https://github.com/DoctorLai/rot47-converter/blob/main/PRIVACY.md"
+          >Privacy policy</a
+        >
+        ·
+        <a href="https://adssettings.google.com/"
+          >Opt out of personalized ads</a
+        >
+      </p>
+    </footer>
+  </body>
+</html>

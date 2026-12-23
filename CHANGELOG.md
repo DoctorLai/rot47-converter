@@ -18,6 +18,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - A canonical URL and `sitemap.xml`.
 - Every translated title and description in the built HTML source, for crawlers
   and visitors without JavaScript.
+- A [tutorial](https://doctorlai.github.io/rot47-converter/docs/), linked from
+  the app in all 25 languages.
 
 ### Changed
 
@@ -28,6 +30,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- The app no longer turns into a blank page when browser storage is full or
+  blocked.
+- Text keeps its punctuation in the right place when the interface is in Arabic,
+  Persian, or Hebrew.
+- Browsers set to Chinese for Hong Kong or Macau, or to `zh-Hant`, now get
+  Traditional Chinese instead of Simplified Chinese.
+- Dark mode no longer has a white border around the page.
 - `Shift` + `Tab` now moves focus out of the text box instead of inserting
   spaces, which had trapped keyboard users.
 - The documented Node.js requirement (`engines`, README, CONTRIBUTING) now
@@ -78,6 +87,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Dark/light mode toggle with persistence.
 - Tab-key support that inserts spaces in the text area.
 
-[Unreleased]: https://github.com/DoctorLai/rot47-converter/compare/v1.1.0...HEAD
-[1.1.0]: https://github.com/DoctorLai/rot47-converter/releases/tag/v1.1.0
-[1.0.0]: https://github.com/DoctorLai/rot47-converter/releases/tag/v1.0.0
+[Unreleased]: https://github.com/DoctorLai/rot47-converter/compare/124c718...HEAD
+[1.1.0]: https://github.com/DoctorLai/rot47-converter/compare/226e357...124c718
+[1.0.0]: https://github.com/DoctorLai/rot47-converter/tree/226e357

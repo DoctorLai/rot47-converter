@@ -3,20 +3,26 @@
 [![CI](https://github.com/DoctorLai/rot47-converter/actions/workflows/ci.yaml/badge.svg)](https://github.com/DoctorLai/rot47-converter/actions/workflows/ci.yaml)
 [![Test Coverage](https://github.com/DoctorLai/rot47-converter/actions/workflows/coverage.yaml/badge.svg)](https://github.com/DoctorLai/rot47-converter/actions/workflows/coverage.yaml)
 [![Deploy to GitHub Pages](https://github.com/DoctorLai/rot47-converter/actions/workflows/deploy.yaml/badge.svg)](https://github.com/DoctorLai/rot47-converter/actions/workflows/deploy.yaml)
-[![JavaScript](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/DoctorLai/rot47-converter/badges/.github/badges/javascript.json)](https://github.com/DoctorLai/rot47-converter/search?l=javascript)
-[![Top Language](https://img.shields.io/github/languages/top/DoctorLai/rot47-converter)](https://github.com/DoctorLai/rot47-converter)
 [![Node.js](https://img.shields.io/badge/node-%5E22.22.2%20%7C%7C%20%5E24.15.0%20%7C%7C%20%3E%3D26-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Code Style: Prettier](https://img.shields.io/badge/code_style-prettier-ff69b4?logo=prettier&logoColor=white)](https://prettier.io/)
 [![License: MIT](https://img.shields.io/github/license/DoctorLai/rot47-converter)](./LICENSE)
-[![Repo Size](https://img.shields.io/github/repo-size/DoctorLai/rot47-converter)](https://github.com/DoctorLai/rot47-converter)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
+
+<details>
+<summary>Repository activity and languages</summary>
+
 [![Last Commit](https://img.shields.io/github/last-commit/DoctorLai/rot47-converter)](https://github.com/DoctorLai/rot47-converter/commits/main)
 [![Commit Activity](https://img.shields.io/github/commit-activity/m/DoctorLai/rot47-converter)](https://github.com/DoctorLai/rot47-converter/commits/main)
-[![Open Issues](https://img.shields.io/github/issues/DoctorLai/rot47-converter)](https://github.com/DoctorLai/rot47-converter/issues)
-[![Open PRs](https://img.shields.io/github/issues-pr/DoctorLai/rot47-converter)](https://github.com/DoctorLai/rot47-converter/pulls)
-[![Forks](https://img.shields.io/github/forks/DoctorLai/rot47-converter?style=flat)](https://github.com/DoctorLai/rot47-converter/network/members)
+[![JavaScript](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/DoctorLai/rot47-converter/badges/.github/badges/javascript.json)](https://github.com/DoctorLai/rot47-converter/search?l=javascript)
+[![Top Language](https://img.shields.io/github/languages/top/DoctorLai/rot47-converter)](https://github.com/DoctorLai/rot47-converter)
+[![Repo Size](https://img.shields.io/github/repo-size/DoctorLai/rot47-converter)](https://github.com/DoctorLai/rot47-converter)
 [![Stars](https://img.shields.io/github/stars/DoctorLai/rot47-converter?style=flat)](https://github.com/DoctorLai/rot47-converter/stargazers)
 [![Watchers](https://img.shields.io/github/watchers/DoctorLai/rot47-converter?style=flat)](https://github.com/DoctorLai/rot47-converter/watchers)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
+[![Forks](https://img.shields.io/github/forks/DoctorLai/rot47-converter?style=flat)](https://github.com/DoctorLai/rot47-converter/network/members)
+[![Open Issues](https://img.shields.io/github/issues/DoctorLai/rot47-converter)](https://github.com/DoctorLai/rot47-converter/issues)
+[![Open PRs](https://img.shields.io/github/issues-pr/DoctorLai/rot47-converter)](https://github.com/DoctorLai/rot47-converter/pulls)
+
+</details>
 
 A simple web-based tool to encode and decode text using the [ROT47 cipher](https://en.wikipedia.org/wiki/ROT47). This app is built with React + Vite and runs entirely in the browser. Type or paste your text, pick your language, and convert it with a click — your text never leaves your device.
 
@@ -36,6 +42,8 @@ A simple web-based tool to encode and decode text using the [ROT47 cipher](https
 ## Live Demo
 
 The live demo is deployed to: [GitHub Page: ROT47 Cipher Tool](https://doctorlai.github.io/rot47-converter/)
+
+New to ROT47? Read the [tutorial](https://doctorlai.github.io/rot47-converter/docs/).
 
 ![image](https://github.com/user-attachments/assets/6d2593cd-4623-44f5-9f92-8bed2a508643)
 
@@ -124,12 +132,16 @@ The app is deployed to GitHub Pages. There are two options:
   [`deploy.yaml`](./.github/workflows/deploy.yaml), which builds and publishes the
   site. Enable it once under **Settings → Pages → Build and deployment → Source:
   GitHub Actions**.
-- **Manual:** run `npm run deploy` to build and publish to the `gh-pages` branch.
+- **Manual:** run `npm run deploy` to build and push to the `gh-pages` branch.
+  GitHub Pages serves that branch only if **Source** is **Deploy from a branch**.
 
-On the deployed site, the build date and commit hash are shown in the footer.
+Both also publish the tutorial, [`docs/index.html`](./docs/index.html), at
+`/docs/`. On the deployed site, the build date and commit hash are shown in the
+app's footer.
 
 To deploy at another URL, update `base` in [`vite.config.js`](./vite.config.js),
-the canonical URL in [`index.html`](./index.html), and
+the canonical URLs in [`index.html`](./index.html) and
+[`docs/index.html`](./docs/index.html), and
 [`public/sitemap.xml`](./public/sitemap.xml).
 
 ## Analytics & Ads
@@ -137,9 +149,10 @@ the canonical URL in [`index.html`](./index.html), and
 The deployed site uses Google Analytics and Google AdSense (see
 [PRIVACY.md](./PRIVACY.md)):
 
-- **Google Analytics** is loaded in [`index.html`](./index.html) from the shared
-  Google tag at `https://doctorlai.github.io/ga.js`. It only reports visits over
-  HTTPS, so local copies are not counted.
+- **Google Analytics** is loaded in [`index.html`](./index.html) and
+  [`docs/index.html`](./docs/index.html) from the shared Google tag at
+  `https://doctorlai.github.io/ga.js`. It only reports visits over HTTPS, so
+  local copies are not counted.
 - **Google AdSense** is added to production builds by a small plugin in
   [`vite.config.js`](./vite.config.js); the dev server never loads it.
 
@@ -168,6 +181,7 @@ Contributions are welcome! Please read the
 
 ## Documentation & Community
 
+- 📖 [Tutorial](https://doctorlai.github.io/rot47-converter/docs/)
 - 📘 [AI-generated wiki (DeepWiki)](https://deepwiki.com/DoctorLai/rot47-converter)
 - 🛟 [Support](./SUPPORT.md)
 - 🔒 [Security Policy](./SECURITY.md)

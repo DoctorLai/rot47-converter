@@ -1,4 +1,8 @@
 /* ========== Base App Styles ========== */
+body {
+  margin: 0;
+}
+
 .app {
   background-color: #ffffff;
   color: #000000;
@@ -163,4 +167,11 @@ footer a {
 [dir="rtl"] .language-select select {
   margin-left: 0;
   margin-right: 0.35rem;
+}
+
+/* The text and the English description can be left-to-right, so let each line
+   set its own direction. Otherwise "Hello!" is shown as "!Hello". */
+textarea,
+.description p {
+  unicode-bidi: plaintext;
 }
